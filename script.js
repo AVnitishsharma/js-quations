@@ -154,9 +154,92 @@
 // }
 
 
-// function Quations----------------------------------------------
-// 1.------------------
-function add(a,b){
-  return a+b;
-}
-console.log(add(11,22));
+// function, array and object Quations----------------------------------------------
+
+// 1.---------------------
+// function greeting(gest = Gest){
+//   console.log(`wellcome ${gest}`);
+  
+// }
+// greeting("Nitish");
+
+// 2.---------------------------
+// function unlimitedNuber(...num){
+//   let sum = 0;
+//   num.forEach((val) =>{
+//     sum = sum+val
+//   })
+//   console.log(sum)
+// }
+// unlimitedNuber(1,2,3,4,4,5,9) //jitne margi daliye sub print ho jayege
+
+// 5.---------------------
+// (function(){
+//   console.log("This is IFFE")
+// })
+
+// 6.------------------------
+// let obj={
+//   name:"nitish",
+//   age:"22",
+//   city:"gurugram"
+// }
+// for(let key in obj){
+//   console.log(key,":", obj[key])
+// }
+
+// 7.------------------------
+// setTimeout(() => {
+//   console.log("ye 3s ke bad print hua")
+// }, 3000);
+
+// 8.----------------
+// let arr = [1,2,,3,4,5]        // map ek nya arr bna kr deta ha pr
+// let newarr = arr.map(function (val){
+//   return val * val
+// })
+// console.log("newarr")
+
+// 9.---------------------------
+// let arr = [1,2,3,4,5,6,7,8,9]       //filter true hone pr hi return krta ha or ek nya arr bna kr deta ha
+// let evenarr = arr.filter((val)=>{
+//   return val%2 === 0
+// })
+// console.log(evenarr);
+
+// 10.---------------------
+// let sellary =[1000,2000,3000,]             //reduce ek number deta ha
+// let allsellary = sellary.reduce((act , val)=>{
+//   return act + val
+// },0)               //ye 0 active value ha
+// console.log(allsellary);
+
+// 11.-----------------
+// let names = ["nitish", "om", "sonu", "ram"]
+// let ans = names.some((val)=>{              // some me ek bhi value ke sath condition true hui to return krega true
+//   return val.length > 3
+// })
+// let ans2 = names.every((val)=>{           //every me har value ke sath condition true hui to return krega true
+//   return val.length>3
+// })
+// console.log(ans,ans2);
+
+// 12.-----------------------
+// let info = {
+//   name:"nitish",
+//   age:23,
+//   city:"dharbanga"
+// }
+// Object.freeze(info)  // isme na hi dusri value add kr skte ho na change kr skte ho
+// Object.seal(info)  // isme dusri value add nhi kr skte ho pr change kr skte ho
+
+// 13.--------------------------
+// let obj = {             //nested object
+//   name:"nitish",
+//   age:22,
+//   address:{
+//     city:"dharbanga",
+//     state:"bihar"
+//   }
+// }
+// console.log(obj.address.state)
